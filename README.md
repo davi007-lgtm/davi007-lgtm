@@ -75,7 +75,6 @@ Actualmente aprendiendo sobre desarrollo web y móvil. Me apasiona la tecnologí
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-|   **Saas Hotel** | Sitio web para reservar hoteles con animaciones fluidas y diseño responsivo | React · Tailwind · Framer Motion |
 |   **Sistema de Inventario** | App móvil para gestionar inventario optimizada para Android | Kotlin · Android |
 |  **Sistema de Cafetería** | Sistema web para gestión de cafetería con backend en Flask | Python · Flask · Bootstrap · JS |
 | **EcoFootPrint** | App Android para monitorear y reducir la huella ambiental | Kotlin · Android |
