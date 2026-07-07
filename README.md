@@ -3,7 +3,7 @@
 </div>
 
 <h3 align="center">
-  Hola, soy Jeaustin 👋
+  Hola, soy Jeaustin 
 </h3>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+##  Sobre mí
 
 ```javascript
 const developer = {
@@ -31,16 +31,16 @@ const developer = {
 
 Actualmente aprendiendo sobre desarrollo web y móvil. Me apasiona la tecnología y tengo muchas ganas de seguir creciendo y adquiriendo nuevas habilidades. Este perfil es un espacio donde comparto mis avances, proyectos y objetivos como programador.
 
-- 🌐 Construyo sitios web con **React**, **Astro** y **Laravel**
-- 📱 Desarrollo apps móviles con **Kotlin** y **Ionic + Angular**
-- 🐍 Trabajo el backend con **Python (Flask)** y **Laravel**
+-  Construyo sitios web con **React**, **Astro**
+-  Desarrollo apps móviles con **Kotlin** y **Ionic + Angular**
+- Trabajo el backend con **Python (Flask)**
 - 🇨🇷 Basado en Costa Rica
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
-#### 🔧 Lenguajes
+#### Lenguajes
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -57,12 +57,11 @@ Actualmente aprendiendo sobre desarrollo web y móvil. Me apasiona la tecnologí
 ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=ionic&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-%23FF5D01.svg?style=for-the-badge&logo=astro&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-%23000000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
-#### 🔧 Herramientas
+####  Herramientas
 
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
@@ -71,7 +70,7 @@ Actualmente aprendiendo sobre desarrollo web y móvil. Me apasiona la tecnologí
 
 ---
 
-## 🚀 Proyectos destacados
+##  Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
@@ -81,7 +80,7 @@ Actualmente aprendiendo sobre desarrollo web y móvil. Me apasiona la tecnologí
 
 ---
 
-## 📊 Estadísticas de GitHub
+## Estadísticas de GitHub
 
 <div align="center">
 
@@ -89,7 +88,7 @@ Actualmente aprendiendo sobre desarrollo web y móvil. Me apasiona la tecnologí
 
 </div>
 
-### ⏱ Racha de Commits
+### Racha de Commits
 
 <div align="center">
 
@@ -99,7 +98,7 @@ Actualmente aprendiendo sobre desarrollo web y móvil. Me apasiona la tecnologí
 
 ---
 
-### 🔗 Encuéntrame
+###  Encuéntrame
 
 <div align="center">
   <a href="https://github.com/davi007-lgtm">
